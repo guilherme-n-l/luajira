@@ -1,0 +1,6 @@
+.direnv/
+.luarocks/
+luacov.report.out
+luacov.stats.out
+result
+result-*

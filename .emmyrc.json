@@ -1,0 +1,14 @@
+{
+  "runtime": {
+    "version": "Lua5.2",
+    "requirePattern": [
+      "?.lua",
+      "?/init.lua"
+    ]
+  },
+  "workspace": {
+    "library": [
+      "lua"
+    ]
+  }
+}
